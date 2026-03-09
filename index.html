@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>PineEdge | Digital Infrastructure for Commodity Trade</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <img src="assets/logo.png" alt="PineEdge"/>
+    </div>
+    <nav class="nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About PineEdge</a>
+      <a href="marketplace.html">The Marketplace</a>
+      <a href="trade.html">What You Can Trade</a>
+      <a href="contact.html">Contact PineEdge</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Digital Infrastructure for Commodity Trade</h1>
+    <div class="sub">A secure B2B marketplace enabling auctions, negotiated transactions, and transparent trading across commodities, recycled materials, and industrial inputs.</div>
+  </div>
+</section>
+
+<section class="panel-dark">
+
+  <div class="section">
+
+    <h2 class="h2">Welcome to PineEdge</h2>
+
+    <div class="callout">
+      <div class="p">
+        <strong>PineEdge</strong> brings structure to markets that have historically relied on fragmented networks and manual processes.
+        We support compliant trade execution, clearer market participation, and faster buyer–seller engagement — without changing how industry works; just making it work better.
+      </div>
+    </div>
+
+<div class="pineedge-panel">
+  <div class="pineedge-gateway">
+
+<!-- MARKETPLACE CARD -->
+
+<div class="pineedge-card">
+
+  <div class="pineedge-title">PineEdge Marketplace</div>
+
+  <div class="pineedge-centre">
+    <div class="pineedge-sub">Enter the digital commodities trading platform</div>
+    <div class="pineedge-sub">Secure B2B marketplace for materials and commodities</div>
+  </div>
+
+  <div class="pineedge-action">
+    <button class="pineedge-button"
+    onclick="window.open('https://app.pineedge.net/marketplace','_blank')">
+    Enter Marketplace
+    </button>
+  </div>
+
+</div>
+
+
+<!-- INVESTOR CARD -->
+
+<div class="pineedge-card">
+
+  <div class="pineedge-title">PineEdge Investment Overview</div>
+
+  <div class="pineedge-centre">
+
+    <div class="pineedge-sub">Overview of platform, roadmap and capital strategy</div>
+
+    <input
+    type="password"
+    id="pineedge-password"
+    placeholder="Enter password"
+    class="pineedge-input">
+
+  </div>
+
+  <div class="pineedge-action">
+    <button class="pineedge-button"
+    onclick="pineedgeCheckPassword()">
+    View Investor Presentation
+    </button>
+  </div>
+
+  <p id="pineedge-error" class="pineedge-error">
+  Incorrect password
+  </p>
+
+</div>
+
+  </div>
+</div>
+
+<script>
+
+/* SELF CONTAINED PASSWORD CHECK */
+
+function pineedgeCheckPassword(){
+
+  var entered =
+  document.getElementById("pineedge-password").value;
+
+  var correctPassword = "pineedge2026";
+
+  if(entered === correctPassword){
+
+    window.open(
+      "https://etepeus.github.io/PineEdge-Investor/",
+      "_blank"
+    );
+
+  }else{
+
+    document.getElementById("pineedge-error").style.display="block";
+
+  }
+
+}
+
+</script>
+
+  </div>
+</section>
+
+<section class="panel-light">
+  <div class="section">
+    <h2 class="h2">The PineEdge Advantage</h2>
+
+    <div class="grid-3">
+      <div class="tile">
+        <img src="assets/image06.png" alt="Trusted Market Participation"/>
+        <h4>Trusted Market Participation</h4>
+        <p>Structured workflows and secure trade execution support reliable interaction between buyers and sellers.</p>
+      </div>
+
+      <div class="tile">
+        <img src="assets/image09.png" alt="Transparency & Verification"/>
+        <h4>Transparency & Verification</h4>
+        <p>Clear visibility into listings, documentation and transaction activity — improving confidence and participation.</p>
+      </div>
+
+      <div class="tile">
+        <img src="assets/image08.png" alt="Efficient & Responsible Trade"/>
+        <h4>Efficient & Responsible Trade</h4>
+        <p>Auctions and negotiated transactions reduce friction, improve efficiency, and expand market access.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel-dark">
+  <div class="section">
+    <h2 class="h2">Marketplace Preview</h2>
+    <div class="p">A modern, structured interface designed for B2B participation — listings, auctions, negotiations, and documentation in one place.</div>
+
+    <div class="preview">
+      <img src="assets/marketplace.png" alt="PineEdge Marketplace Preview"/>
+    </div>
+
+    <div style="margin-top:22px;">
+      <a class="btn" href="marketplace.html">Explore the Marketplace</a>
+    </div>
+  </div>
+</section>
+
+<section class="panel-light">
+  <div class="section">
+    <h2 class="h2">What You Can Trade</h2>
+    <div class="p">PineEdge supports a growing range of commodities and industrial materials — including recycled inputs and secondary materials.</div>
+
+    <div class="grid-3" style="margin-top:34px;">
+      <div class="tile">
+        <img src="assets/image02.png" alt="Recycled Materials"/>
+        <h4>Recycled Materials</h4>
+        <p>Recovered materials processed for reuse across construction, manufacturing, and infrastructure supply chains.</p>
+      </div>
+
+      <div class="tile">
+        <img src="assets/image05.png" alt="Construction & Environmental Materials"/>
+        <h4>Construction & Environmental Materials</h4>
+        <p>Materials used across construction, remediation, and environmental management projects.</p>
+      </div>
+
+      <div class="tile">
+        <img src="assets/image04.png" alt="Industrial Materials"/>
+        <h4>Industrial Materials</h4>
+        <p>Industrial inputs and processed materials supporting manufacturing and operations.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:22px;">
+      <a class="btn" href="trade.html">View Trade Categories</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  Copyright © 2026 PineEdge — All Rights Reserved.
+</footer>
+
+</body>
+</html>
